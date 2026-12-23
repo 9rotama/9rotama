@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="320" viewBox="0 0 320 320">
+<style><![CDATA[
+@property --a{syntax:'<angle>';inherits:false;initial-value:0deg}
+.stage{position:relative;width:320px;height:320px}
+.f{position:absolute;left:50%;top:50%;width:100px;height:100px;transform-origin:0 0;
+transform:perspective(800px) rotateX(-20deg) rotateY(var(--a)) var(--m);
+animation-duration:8s;animation-iteration-count:infinite;animation-timing-function:linear,step-end}
+@keyframes spin{to{--a:360deg}}
+@keyframes v0{0%{opacity:1}22.3611%{opacity:0}77.9167%{opacity:1}100%{opacity:1}}
+@keyframes v1{0%{opacity:1}22.3611%{opacity:0}77.9167%{opacity:1}100%{opacity:1}}
+@keyframes v2{0%{opacity:0}27.7778%{opacity:1}72.2222%{opacity:0}100%{opacity:0}}
+@keyframes v3{0%{opacity:0}27.7778%{opacity:1}72.2222%{opacity:0}100%{opacity:0}}
+@keyframes v4{0%{opacity:0}52.7778%{opacity:1}97.2222%{opacity:0}100%{opacity:0}}
+@keyframes v5{0%{opacity:0}52.7778%{opacity:1}97.2222%{opacity:0}100%{opacity:0}}
+@keyframes v6{0%{opacity:0}2.9167%{opacity:1}47.3611%{opacity:0}100%{opacity:0}}
+@keyframes v7{0%{opacity:0}2.9167%{opacity:1}47.3611%{opacity:0}100%{opacity:0}}
+@keyframes v8{0%{opacity:1}100%{opacity:1}}
+@keyframes v9{0%{opacity:1}100%{opacity:1}}
+@keyframes v10{0%{opacity:0}100%{opacity:0}}
+@keyframes v11{0%{opacity:0}100%{opacity:0}}
+]]></style>
+<foreignObject x="0" y="0" width="320" height="320">
+<div xmlns="http://www.w3.org/1999/xhtml" class="stage">
+<div class="f" style="background:linear-gradient(to bottom right,#bc6e42 50%,transparent 50%);--m:matrix3d(1.808,-1.808,0,0,1.8096,0.0016,0,0,0,0,1,0,-90.5367,90.2683,90,1);animation-name:spin,v0"></div>
+<div class="f" style="background:linear-gradient(to bottom right,#bc6e42 50%,transparent 50%);--m:matrix3d(-0.0016,-1.8096,0,0,1.808,-1.808,0,0,0,0,1,0,-90.2683,90.5367,90,1);animation-name:spin,v1"></div>
+<div class="f" style="background:linear-gradient(to bottom right,#59341f 50%,transparent 50%);--m:matrix3d(1.808,-1.808,0,0,-0.0016,-1.8096,0,0,0,0,-1,0,-90.2683,90.5367,-90,1);animation-name:spin,v2"></div>
+<div class="f" style="background:linear-gradient(to bottom right,#59341f 50%,transparent 50%);--m:matrix3d(1.8096,0.0016,0,0,1.808,-1.808,0,0,0,0,-1,0,-90.5367,90.2683,-90,1);animation-name:spin,v3"></div>
+<div class="f" style="background:linear-gradient(to bottom right,#59341f 50%,transparent 50%);--m:matrix3d(0,-1.808,1.808,0,0,-1.8096,-0.0016,0,1,0,0,0,90,90.5367,-90.2683,1);animation-name:spin,v4"></div>
+<div class="f" style="background:linear-gradient(to bottom right,#59341f 50%,transparent 50%);--m:matrix3d(0,0.0016,1.8096,0,0,-1.808,1.808,0,1,0,0,0,90,90.2683,-90.5367,1);animation-name:spin,v5"></div>
+<div class="f" style="background:linear-gradient(to bottom right,#9b5b36 50%,transparent 50%);--m:matrix3d(0,-1.808,1.808,0,0,0.0016,1.8096,0,-1,0,0,0,-90,90.2683,-90.5367,1);animation-name:spin,v6"></div>
+<div class="f" style="background:linear-gradient(to bottom right,#9b5b36 50%,transparent 50%);--m:matrix3d(0,-1.8096,-0.0016,0,0,-1.808,1.808,0,-1,0,0,0,-90,90.5367,-90.2683,1);animation-name:spin,v7"></div>
+<div class="f" style="background:linear-gradient(to bottom right,#cc7848 50%,transparent 50%);--m:matrix3d(1.808,0,1.808,0,-0.0016,0,1.8096,0,0,-1,0,0,-90.2683,-90,-90.5367,1);animation-name:spin,v8"></div>
+<div class="f" style="background:linear-gradient(to bottom right,#cc7848 50%,transparent 50%);--m:matrix3d(1.8096,0,-0.0016,0,1.808,0,1.808,0,0,-1,0,0,-90.5367,-90,-90.2683,1);animation-name:spin,v9"></div>
+<div class="f" style="background:linear-gradient(to bottom right,#59341f 50%,transparent 50%);--m:matrix3d(1.808,0,1.808,0,1.8096,0,-0.0016,0,0,1,0,0,-90.5367,90,-90.2683,1);animation-name:spin,v10"></div>
+<div class="f" style="background:linear-gradient(to bottom right,#59341f 50%,transparent 50%);--m:matrix3d(-0.0016,0,1.8096,0,1.808,0,1.808,0,0,1,0,0,-90.2683,90,-90.5367,1);animation-name:spin,v11"></div>
+</div>
+</foreignObject>
+</svg>
