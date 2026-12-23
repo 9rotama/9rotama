@@ -5,10 +5,10 @@ clip-path も崩す。そのため面ごとに変換を持たせ、裏面と重�
 重なり順を重心の距離で決めると、顔に付いた目や耳の前後が破綻するので、
 凸な塊(cell)に分けて分離平面で決める。
 """
-import itertools, json, math, sys
+import itertools, json, math, os, sys
 from rings import sub, cross, dot, norm, mean, weld, components, rings
 
-D, TILT, DUR, SAMPLES, SIZE, FIT = 900, -18, 4, 360, 360, 0.78
+D, TILT, DUR, SAMPLES, SIZE, FIT = 900, -18, 4, 360, 360, float(os.environ.get("FIT", 0.78))
 LIGHT = norm([-0.3, 0.75, 0.6])
 SIDES = 6                                   # 筒の断面の角数
 SEGMENTS = {"left_eye": 6, "right_eye": 6, "tail": 8}
@@ -140,7 +140,8 @@ def load_cells(path):
         for c in cells:
             if c["tube"] == tube and min(dot(pl[0], v) for v in c["hull"]) < pl[1]: clip_cell(c, pl)
     clip_cell(body, bottom)
-    cells = [c for c in cells if c["faces"]]
+    only = os.environ.get("PARTS")          # 例: PARTS=head,left_eye,right_eye,Cone.002
+    cells = [c for c in cells if c["faces"] and (not only or c["part"] in only.split(","))]
     P = [v for c in cells for v in verts(c)]
     lo, hi = ([f(p[k] for p in P) for k in range(3)] for f in (min, max))
     ctr = mul(add(lo, hi), 0.5)
