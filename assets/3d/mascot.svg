@@ -2,10 +2,10 @@
 <style><![CDATA[
 @property --a{syntax:'<angle>';inherits:false;initial-value:0deg}
 .s{position:relative;width:360px;height:360px}
-.g{position:absolute;inset:0;animation-duration:10s;animation-iteration-count:infinite;animation-timing-function:step-end}
+.g{position:absolute;inset:0;animation-duration:4s;animation-iteration-count:infinite;animation-timing-function:step-end}
 i{position:absolute;left:50%;top:50%;width:100px;height:100px;transform-origin:0 0;
 transform:perspective(900px) rotateX(-18deg) rotateY(var(--a)) var(--m);
-animation-duration:10s;animation-iteration-count:infinite;animation-timing-function:linear,step-end}
+animation-duration:4s;animation-iteration-count:infinite;animation-timing-function:linear,step-end}
 @keyframes spin{to{--a:360deg}}
 @keyframes g0{0%{z-index:19}23.056%{z-index:31}77.222%{z-index:19}100%{z-index:19}}
 @keyframes g1{0%{z-index:18}21.389%{z-index:16}29.722%{z-index:15}30.556%{z-index:14}35%{z-index:13}36.389%{z-index:12}38.056%{z-index:11}39.167%{z-index:2}47.222%{z-index:1}50.556%{z-index:0}77.222%{z-index:8}88.333%{z-index:14}89.167%{z-index:16}91.944%{z-index:17}100%{z-index:17}}

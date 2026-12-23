@@ -8,7 +8,7 @@ clip-path も崩す。そのため面ごとに変換を持たせ、裏面と重�
 import itertools, json, math, sys
 from rings import sub, cross, dot, norm, mean, weld, components, rings
 
-D, TILT, DUR, SAMPLES, SIZE, FIT = 900, -18, 10, 360, 360, 0.78
+D, TILT, DUR, SAMPLES, SIZE, FIT = 900, -18, 4, 360, 360, 0.78
 LIGHT = norm([-0.3, 0.75, 0.6])
 SIDES = 6                                   # 筒の断面の角数
 SEGMENTS = {"left_eye": 6, "right_eye": 6, "tail": 8}
